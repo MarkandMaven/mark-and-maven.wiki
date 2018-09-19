@@ -1,1 +1,3 @@
-Welcome to the mavenOS wiki!
+Mark and Maven is a hiring platform. It improves on the resume with a profile that's dynamic, verifiable, and contextual, better-representing and valuing the job candidate. MaM profiles help to solve the pervasive issues in diversity, gender imbalance, and talent underavailability by improving the accuracy at which all candidates are priced, especially under-valued ones.
+
+This wiki is a catalogue of its release notes since creation (August 2018)
